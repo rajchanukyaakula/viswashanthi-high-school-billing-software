@@ -1,0 +1,232 @@
+/* =========================================================================
+   Viswashanthi High School — Precision A4 Print Stylesheet
+   ========================================================================= */
+
+@page {
+  size: A4 portrait;
+  margin: 5mm;
+}
+
+@media print {
+  html, body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  #app, #modal-root, #toast-root {
+    display: none !important;
+  }
+
+  #print-root {
+    display: block !important;
+    width: 100% !important;
+  }
+
+  .receipt-dual-print {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    page-break-inside: avoid;
+  }
+
+  .receipt-sheet {
+    border: 1px solid #cbd5e1 !important;
+    padding: 12px 16px 10px !important;
+    border-radius: 5px !important;
+    page-break-inside: avoid;
+  }
+
+  .rcpt-cut-line {
+    margin: 9px 0 !important;
+  }
+
+  /* Print Reports (Daily Collection & Follow-Up Call Sheet) */
+  .print-report {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+    color: #0f172a;
+    width: 100%;
+  }
+
+  .print-report-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 2.5px solid #1e40af;
+    padding-bottom: 8px;
+    margin-bottom: 12px;
+  }
+
+  .print-report-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .print-report-brand img {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  .print-report-title {
+    font-size: 16px;
+    font-weight: 800;
+    color: #1e3a8a;
+  }
+
+  .print-report-sub {
+    font-size: 10.5px;
+    color: #475569;
+  }
+
+  .print-kpi-strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+
+  .print-kpi-box {
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    padding: 7px 10px;
+    background: #f8fafc !important;
+  }
+  .print-kpi-box .k { font-size: 9px; font-weight: 700; color: #64748b; text-transform: uppercase; }
+  .print-kpi-box .v { font-size: 13.5px; font-weight: 800; color: #0f172a; margin-top: 2px; }
+
+  table.print-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 9.5px;
+  }
+  table.print-table th {
+    background: #e2e8f0 !important;
+    color: #0f172a;
+    border: 1px solid #94a3b8;
+    padding: 5px 6px;
+    text-align: left;
+    font-weight: 800;
+    font-size: 9px;
+  }
+  table.print-table td {
+    border: 1px solid #cbd5e1;
+    padding: 5px 6px;
+    vertical-align: top;
+  }
+  table.print-table td.num, table.print-table th.num {
+    text-align: right;
+    white-space: nowrap;
+  }
+  table.print-table td.remarks-cell {
+    height: 36px;
+    min-width: 180px;
+    width: 30%;
+  }
+  table.print-table tr {
+    page-break-inside: avoid;
+  }
+
+  .print-sig-row {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 28px;
+    font-size: 10.5px;
+    font-weight: 700;
+    padding: 0 10px;
+  }
+  .print-sig-box {
+    border-top: 1px solid #334155;
+    padding-top: 4px;
+    min-width: 170px;
+    text-align: center;
+  }
+
+  /* Hall Ticket Print Layout (4 compact Hall Tickets per A4 page, no photo box) */
+  .ht-page {
+    page-break-after: always;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 1.5mm;
+  }
+  .ht-page:last-child { page-break-after: auto; }
+  .ht-card {
+    border: 1.5px solid #1e3a8a;
+    border-radius: 4px;
+    padding: 5px 10px 4px;
+    background: #fff !important;
+    page-break-inside: avoid;
+  }
+  .ht-cut-line {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 7px;
+    color: #64748b;
+    line-height: 1;
+    margin: 0;
+  }
+  .ht-cut-line::before, .ht-cut-line::after {
+    content: "";
+    flex: 1;
+    border-top: 1px dashed #94a3b8;
+  }
+  .ht-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1.5px solid #1e40af;
+    padding-bottom: 3px;
+    margin-bottom: 3px;
+  }
+  .ht-brand { display: flex; align-items: center; gap: 6px; }
+  .ht-brand img { width: 26px; height: 26px; border-radius: 50%; object-fit: cover; }
+  .ht-school { font-size: 11px; font-weight: 900; color: #1e3a8a; text-transform: uppercase; line-height: 1.1; }
+  .ht-addr { font-size: 7.2px; color: #475569; }
+  .ht-badge { text-align: right; }
+  .ht-title { font-size: 10.5px; font-weight: 900; color: #1e40af; letter-spacing: 0.3px; }
+  .ht-exam { font-size: 8.2px; font-weight: 700; color: #0f172a; margin-top: 0.5px; }
+  .ht-meta-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5px 8px;
+    font-size: 8.2px;
+    margin-bottom: 3px;
+    line-height: 1.25;
+  }
+  table.ht-table th {
+    padding: 2px 4px !important;
+    font-size: 7.5px !important;
+    line-height: 1.1;
+  }
+  table.ht-table td {
+    padding: 1.5px 4px !important;
+    font-size: 7.5px !important;
+    line-height: 1.15;
+  }
+  .ht-rules {
+    font-size: 6.8px;
+    color: #475569;
+    margin-top: 2.5px;
+    line-height: 1.15;
+  }
+  .ht-sigs {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    font-size: 7.5px;
+    font-weight: 700;
+  }
+  .ht-sig {
+    border-top: 1px solid #334155;
+    padding-top: 2px;
+    min-width: 105px;
+    text-align: center;
+  }
+}

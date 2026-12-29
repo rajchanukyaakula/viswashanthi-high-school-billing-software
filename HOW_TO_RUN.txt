@@ -1,0 +1,41 @@
+VISWASHANTHI HIGH SCHOOL — FEE BILLING & MANAGEMENT SOFTWARE
+===========================================================
+
+HOW TO START THE SOFTWARE
+-------------------------
+
+1) On Windows:
+   - Extract this ZIP folder completely (Right-click -> Extract All).
+   - Double-click "Start_Windows.bat".
+   - Wait 2 seconds — your browser opens automatically to http://localhost:8787
+
+   (First-time only: requires Python 3 from https://www.python.org/downloads/
+    with "Add Python to PATH" checked.)
+
+2) On Mac:
+   - Double-click the ZIP to extract it.
+   - Double-click "Start_Mac.command".
+   - (If macOS shows a security prompt the first time: right-click -> Open -> Open.)
+   - Your browser opens automatically to http://localhost:8787
+
+   (Or in Terminal inside this folder: ./start.sh)
+
+
+DEFAULT LOGIN ACCOUNTS
+----------------------
+  Principal / Admin :  admin       /  admin123
+  Editor (Students) :  editor      /  editor123
+  Accountant 1      :  accountant1 /  acc123
+  Accountant 2      :  accountant2 /  acc234
+
+(Change default passwords in Admin -> Settings & Audit -> Staff Login Accounts.)
+
+
+WHERE YOUR DATA & BACKUPS ARE SAVED
+-----------------------------------
+  Database           : data/school_fees.db
+  Latest Excel Backup: backups/Viswashanthi_Fee_Backup_Latest.xlsx
+  Daily Excel Copies : backups/daily/
+  Dual PDF Receipts  : backups/receipts/
+
+Keep this folder backed up on a USB drive or Google Drive for extra safety!
