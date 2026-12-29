@@ -1,0 +1,27 @@
+# Runtime database & auto-generated backups
+data/*.db
+data/*.db-wal
+data/*.db-shm
+backups/*.xlsx
+backups/*.tmp
+backups/daily/*.xlsx
+backups/daily/*.tmp
+backups/receipts/*.pdf
+backups/receipts/*.tmp
+backups/halltickets/*.pdf
+backups/halltickets/*.tmp
+
+# Keep folder structure
+!data/.gitkeep
+!backups/.gitkeep
+!backups/daily/.gitkeep
+!backups/receipts/.gitkeep
+!backups/halltickets/.gitkeep
+
+# Python / OS artifacts
+__pycache__/
+*.py[cod]
+*.so
+.DS_Store
+.env
+*.log
